@@ -1,0 +1,3 @@
+highrise-bot
+requests
+websockets
